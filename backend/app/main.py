@@ -133,7 +133,8 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
-        "http://10.210.85.38:5174"
+        "http://10.210.85.38:5174",
+        "https://scam-breaker-five.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
